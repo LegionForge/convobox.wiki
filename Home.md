@@ -13,8 +13,8 @@ tells you *where each kind of answer lives* and gives you the two tables
 several files in the repo.
 
 - **Repo:** https://github.com/LegionForge/convobox
-- **Version:** 0.3.1 (pre-release; extensively live-tested prototype, not a
-  packaged release)
+- **Version:** 0.4.0 -- the first release published to PyPI as
+  [`legionforge-convobox`](https://pypi.org/project/legionforge-convobox/)
 - **Requires:** Python 3.12+, plus a coding-agent CLI you can already run
 
 ---
