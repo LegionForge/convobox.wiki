@@ -69,5 +69,6 @@ The research is a living log, not a closed issue:
 ---
 
 *Wiki pages: [Home](Home) · [Quickstart](Quickstart) · [Architecture](Architecture) ·
-[Getting Started](Getting-Started) · [Acknowledgements](Acknowledgements) ·
+[Getting Started](Getting-Started) · [Settings](Settings) ·
+[Acknowledgements](Acknowledgements) ·
 [Related Projects](Related-Projects)*

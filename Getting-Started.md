@@ -150,3 +150,9 @@ your device), `scripts/voice_picker_tui.py` (browse and audition voices),
 `scripts/roundtrip_smoketest.py` (TTS → STT round-trip for any phrase — use
 this to check a candidate safeword), and `scripts/settings_tui.py` (edit
 `convobox.yaml` with validation).
+
+---
+
+*Wiki pages: [Home](Home) · [Quickstart](Quickstart) · [Architecture](Architecture) ·
+[Getting Started](Getting-Started) · [Settings](Settings) ·
+[Acknowledgements](Acknowledgements) · [Related Projects](Related-Projects)*

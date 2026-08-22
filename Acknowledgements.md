@@ -83,5 +83,6 @@ for the repo-wide attribution convention.
 ---
 
 *Wiki pages: [Home](Home) · [Quickstart](Quickstart) · [Architecture](Architecture) ·
-[Getting Started](Getting-Started) · [Acknowledgements](Acknowledgements) ·
+[Getting Started](Getting-Started) · [Settings](Settings) ·
+[Acknowledgements](Acknowledgements) ·
 [Related Projects](Related-Projects)*

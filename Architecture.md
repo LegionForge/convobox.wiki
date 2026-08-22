@@ -127,5 +127,6 @@ walkthroughs, and they're the fastest way in:
 ---
 
 *Wiki pages: [Home](Home) · [Quickstart](Quickstart) · [Architecture](Architecture) ·
-[Getting Started](Getting-Started) · [Acknowledgements](Acknowledgements) ·
+[Getting Started](Getting-Started) · [Settings](Settings) ·
+[Acknowledgements](Acknowledgements) ·
 [Related Projects](Related-Projects)*

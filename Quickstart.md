@@ -87,5 +87,6 @@ for the full list and why some earlier defaults were replaced.
 ---
 
 *Wiki pages: [Home](Home) · [Quickstart](Quickstart) · [Architecture](Architecture) ·
-[Getting Started](Getting-Started) · [Acknowledgements](Acknowledgements) ·
+[Getting Started](Getting-Started) · [Settings](Settings) ·
+[Acknowledgements](Acknowledgements) ·
 [Related Projects](Related-Projects)*
